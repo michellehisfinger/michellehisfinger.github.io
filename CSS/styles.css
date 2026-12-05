@@ -191,7 +191,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 .scroll-container img:last-child { margin-right: 0; padding-right: 0; }
 
-.portfolio-credits p { font-size: 12px; line-height: 1.35; margin: 4px 0 0; }
+.portfolio-credits p { font-size: 12px; line-height: 1.35; margin: 8px 0 0 0; }
 
 /* =========================================================
    DESKTOP - MOBILE APP / MOBILE WEB PROJECTS
