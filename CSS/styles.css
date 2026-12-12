@@ -563,35 +563,43 @@ img { display: block; max-width: 100%; }
 .portfolio-hero h2 { margin-bottom: 1rem; margin-right: 1rem; }
 .portfolio-hero p { margin: 0; white-space: normal; }
 
+/* Portfolio Layout */
 .portfolio-section { padding: 1rem 0 ; }
-
 .portfolio-list { display: flex; flex-direction: column; gap: 2rem; width: 100%; }
-
 .portfolio-row { display: block; width: 100%; }
 
-.portfolio-label {
-  display: block; text-align: center; 
+/* Category Label */
+.portfolio-label { display: block; text-align: center; 
   font-size: 1.8rem; font-weight: 700; margin-bottom: 0.8rem;
   writing-mode: horizontal-tb; transform: none;
   width: auto; min-height: auto; background: none; box-shadow: none; }
 
-.portfolio-panel {
-  width: 100%; min-height: 265px;
+/* Portfolio Panel */  
+.portfolio-panel { width: 100%; min-height: 265px; height: auto;
   border: 1.5px solid var(--primary-purple-900); border-radius: 20px;
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
   padding: 0.3rem  1.2rem 1.2rem; box-sizing: border-box; overflow: hidden; }
 
-.scroll-container { width: 100%; height: auto; display: flex; align-items: flex-start;
-  overflow-x: auto; overflow-y: hidden; padding: 0 0 1rem; box-sizing: border-box; }
+.portfolio-panel::before {
+  content: attr(data-title); display: block; text-align: center; color: var(--primary-purple-900); 
+  font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
 
-.scroll-container img { height: 100%; width: auto; max-width: none;
-  flex-shrink: 0; object-fit: contain; }
+/* Horizontal Gallery */  
+.scroll-container,
+.scroll-container.caption-gallery { display: flex; align-items: flex-start;
+  gap: 1rem; width: 100%; height: auto; overflow-x: auto; overflow-y: hidden;
+  padding: 0; box-sizing: border-box; }
 
+/* Individual Artwork */  
 .portfolio-item { display: flex; flex-direction: column;
   flex: 0 0 auto; margin: 0; padding: 0; }
 
-/* Artwork Image */
+/* Gallery Images */
+.scroll-container img,
+.scroll-container.caption-gallery img { display: block; height: 240px;
+  width: auto; max-width: none; flex-shrink: 0; object-fit: contain; margin: 0; padding: 0; }
 
+/* Artwork Image */
 .portfolio-item img { display: block; height: 320px; width: auto;
   max-width: none; object-fit: contain; margin: 0; }
 
@@ -607,9 +615,6 @@ img { display: block; max-width: 100%; }
 .portfolio-item figcaption span { display: block; font-size: 1.4rem; font-weight: 400;
   color: var(--primary-grey-950); line-height: 1.4; margin-top: 0.3rem; }
 
-.portfolio-panel::before {
-  content: attr(data-title); display: block; text-align: center; color: var(--primary-purple-900); 
-  font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
 
 /* ===== 9. MOBILE - ABOUTME ===== */
 .aboutme-hero { margin: 4rem 0 2rem 1rem; }
