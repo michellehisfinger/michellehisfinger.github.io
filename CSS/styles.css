@@ -617,13 +617,16 @@ img { display: block; max-width: 100%; }
   width: 0; min-width: 100%; }
 
 /* Caption Title */
-.portfolio-item figcaption strong { display: block; font-size: 1.6rem; font-weight: 700;
-  color: var(--primary-purple-900); line-height: 1.4; }
+.portfolio-item figcaption strong { display: block; font-size: 1rem; font-weight: 600;
+  color: var(--primary-purple-900); line-height: 1.2; }
 
 /* Caption Description */
-.portfolio-item figcaption span { display: block; font-size: 1.4rem; font-weight: 400;
-  color: var(--primary-grey-950); line-height: 1.4; margin-top: 0.3rem; }
+.portfolio-item figcaption span { display: block; font-size: 1rem; font-weight: 400;
+  color: var(--primary-grey-950); line-height: 1; margin-top: 0.3rem; }
 
+/* Hide Captions on Mobile */
+.portfolio-item figcaption,
+.caption-gallery figcaption { display: none; }
 
 /* ===== 9. MOBILE - ABOUTME ===== */
 .aboutme-hero { margin: 4rem 0 2rem 1rem; }
