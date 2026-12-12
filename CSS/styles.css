@@ -164,30 +164,46 @@ body { display: flex; background-color: var(--primary-ivory-50); }
   padding: 1.7rem 1.5rem 0 1.5rem ; box-sizing: border-box; overflow: hidden; }
 
 /* Horizontal Gallery */  
-.scroll-container { width: 100%; height: auto;
-  overflow-x: auto; overflow-y: hidden; gap: 1rem;  
-  display: flex; align-items: flex-start; padding: 0; box-sizing: border-box; }
+.scroll-container,
+.scroll-container.caption-gallery {
+  display: flex; align-items: flex-start; gap: 1rem;
+  width: 100%; height: auto; max-height: none;
+  overflow-x: auto; overflow-y: hidden;
+  padding: 0; box-sizing: border-box; }
 
 /* Gallery Images */  
 .scroll-container img {
-  display: block; height: 320px; width: auto;  max-width: none; flex-shrink: 0; 
-  object-fit: contain; margin: 0; padding: 0; box-sizing: border-box; }
+  display: block; height: 320px; width: auto;
+  max-width: none; flex-shrink: 0;
+  object-fit: contain; margin: 0; padding: 0; }
 
 /* Individual Artwork */
-.portfolio-item { display: flex; flex-direction: column; flex: 0 0 auto; 
-  width: max-content; height: auto; margin: 0; padding: 0; }
+.scroll-container .portfolio-item {
+  display: block; flex: 0 0 auto;
+  width: max-content; height: auto;
+  margin: 0; padding: 0; }
+
+/* Artwork Image */
+.scroll-container .portfolio-item img {
+  display: block; height: 320px; max-height: 320px;
+  width: auto; max-width: none;
+  object-fit: contain; margin: 0; padding: 0; }
 
 /* Caption */
-.portfolio-item figcaption { display: block; margin-top: 1rem;
-  text-align: center; white-space: normal; width: 0; min-width: 100%; }
+.scroll-container .portfolio-item figcaption {
+  display: block; margin-top: 1rem;
+  text-align: center; white-space: normal;
+  width: 0; min-width: 100%; }
 
 /* Caption Title */
-.portfolio-item figcaption strong { display: block; font-size: 1.6rem;
-  font-weight: 700; color: var(--primary-purple-900); line-height: 1.4; }
+.portfolio-item figcaption strong {
+  display: block; font-size: 1.6rem; font-weight: 700;
+  color: var(--primary-purple-900); line-height: 1.4; }
 
 /* Caption Description */
-.portfolio-item figcaption span { display: block; font-size: 1.4rem;
-  font-weight: 400; color: var(--primary-grey-950);
+.portfolio-item figcaption span {
+  display: block; font-size: 1.4rem; font-weight: 400;
+  color: var(--primary-grey-950);
   line-height: 1.4; margin-top: 0.3rem; }
 
 /* Project Credits */
