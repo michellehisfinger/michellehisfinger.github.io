@@ -142,20 +142,26 @@ min-width: 0; }
 max-width: min(100%, 110px); max-height: 80px; margin: 0; transform: none; }
 
 @media (min-width: 600px) {
-.site-footer .footer-logo {
-flex: 0 0 clamp(100px, 14vw, 220px);
-}
+  .site-footer .footer-logo {
+    flex: 0 0 clamp(100px, 14vw, 220px);
+  }
 
-.site-footer .footer-logo video {
-display: block;
-width: 100%;
-height: clamp(100px, 12vw, 160px);
-max-width: 100%;
-max-height: none;
-object-fit: contain;
-transform: none;
+  .site-footer .footer-logo video {
+    display: block;
+    width: 100%;
+    height: clamp(100px, 12vw, 160px);
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    transform: none;
+  }
 }
-}
+  .site-footer .footer-logo { flex: 0 0 clamp(100px, 14vw, 220px); }
+
+  .site-footer .footer-logo video { display: block; width: 100%;
+    height: clamp(100px, 12vw, 160px); max-width: 100%; max-height: none;
+    object-fit: contain; transform: none; } }
+
 /* ===== 7. PORTFOLIO PAGE ===== */
 
 .portfolio-hero { margin: 7rem 0 2rem 4rem; }
@@ -178,20 +184,47 @@ display: flex; align-items: center; justify-content: center;
 writing-mode: vertical-rl; transform: rotate(180deg); }
 
 .portfolio-panel { flex: 1; min-height: 360px; border: 1.5px solid var(--purple-700);
-border-radius: 18px; box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
+  border-radius: 18px; box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
+.portfolio-panel { flex: 1; min-height: 360px; min-height: 360px; 
+  border: 1.5px solid var(--purple-700); border-radius: 18px; 
+  box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
 padding: 1.7rem 1.5rem 0 1.5rem ; box-sizing: border-box; overflow: hidden; }
 
 .scroll-container { width: 100%; height: 320px;
-white-space: nowrap; overflow-x: auto; overflow-y: hidden; gap: 1rem;  
-display: flex; align-items: center; padding: 0; box-sizing: border-box; }
+  white-space: nowrap; overflow-x: auto; overflow-y: hidden; gap: 1rem;  
+  display: flex; align-items: center; padding: 0; box-sizing: border-box; }
+/* Horizontal Gallery */  
+.scroll-container { width: 100%; height: auto;
+  overflow-x: auto; overflow-y: hidden; gap: 1rem;  
+  display: flex; align-items: flex-start; padding: 0; box-sizing: border-box; }
 
+/* Gallery Images */  
 .scroll-container img {
-display: block; height: 100%; width: auto;  max-width: none; margin-right: 1rem; 
-flex-shrink: 0; object-fit: contain; padding: 0; vertical-align: middle; 
-box-sizing: border-box; }
+  display: block; height: 100%; width: auto;  max-width: none; margin-right: 1rem; 
+  flex-shrink: 0; object-fit: contain; padding: 0; vertical-align: middle; 
+  box-sizing: border-box; }
+  display: block; height: 320px; width: auto;  max-width: none; flex-shrink: 0; 
+  object-fit: contain; margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Individual Artwork */
+.portfolio-item { display: flex; flex-direction: column; flex: 0 0 auto; 
+  width: max-content; height: auto; margin: 0; padding: 0; }
 
 .scroll-container img:last-child { margin-right: 0; }
+/* Caption */
+.portfolio-item figcaption { display: block; margin-top: 1rem;
+  text-align: center; white-space: normal; width: 0; min-width: 100%; }
 
+/* Caption Title */
+.portfolio-item figcaption strong { display: block; font-size: 1.6rem;
+  font-weight: 700; color: var(--primary-purple-900); line-height: 1.4; }
+
+/* Caption Description */
+.portfolio-item figcaption span { display: block; font-size: 1.4rem;
+  font-weight: 400; color: var(--primary-grey-950);
+  line-height: 1.4; margin-top: 0.3rem; }
+
+/* Project Credits */
 .portfolio-credits p { font-size: 12px; line-height: 1.35; }
 .portfolio-credits { margin-top: 32px; }
 
@@ -598,16 +631,20 @@ padding: 0; box-sizing: border-box; }
 .scroll-container img,
 .scroll-container.caption-gallery img,
 .portfolio-item img {
-display: block;
-height: 240px;
-max-height: 240px;
-width: auto;
-max-width: none;
-flex-shrink: 0;
-object-fit: contain;
-margin: 0;
-padding: 0;
+  display: block;
+  height: 240px;
+  max-height: 240px;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
 }
+.portfolio-item img { display: block; height: 240px; max-height: 240px;
+  width: auto; max-width: none; flex-shrink: 0; object-fit: contain;
+  margin: 0; padding: 0; }
+
 /* Artwork Image */
 .portfolio-item img { display: block; height: 320px; width: auto;
 max-width: none; object-fit: contain; margin: 0; }
@@ -617,16 +654,12 @@ max-width: none; object-fit: contain; margin: 0; }
 width: 0; min-width: 100%; }
 
 /* Caption Title */
-.portfolio-item figcaption strong { display: block; font-size: 1.6rem; font-weight: 700;
-  color: var(--primary-purple-900); line-height: 1.4; }
 .portfolio-item figcaption strong { display: block; font-size: 1rem; font-weight: 600;
-  color: var(--primary-purple-900); line-height: 1.2; }
+color: var(--primary-purple-900); line-height: 1.2; }
 
 /* Caption Description */
-.portfolio-item figcaption span { display: block; font-size: 1.4rem; font-weight: 400;
-  color: var(--primary-grey-950); line-height: 1.4; margin-top: 0.3rem; }
 .portfolio-item figcaption span { display: block; font-size: 1rem; font-weight: 400;
-  color: var(--primary-grey-950); line-height: 1; margin-top: 0.3rem; }
+color: var(--primary-grey-950); line-height: 1; margin-top: 0.3rem; }
 
 /* Hide Captions on Mobile */
 .portfolio-item figcaption,
