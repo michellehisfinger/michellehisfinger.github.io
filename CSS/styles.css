@@ -190,6 +190,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
   flex-shrink: 0; object-fit: contain; padding: 0; vertical-align: middle; 
   box-sizing: border-box; }
 
+.scroll-container img:last-child { margin-right: 0; }
+
 .portfolio-credits p { font-size: 12px; line-height: 1.35; }
 .portfolio-credits { margin-top: 32px; }
 
