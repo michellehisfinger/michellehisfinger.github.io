@@ -591,14 +591,23 @@ img { display: block; max-width: 100%; }
   padding: 0; box-sizing: border-box; }
 
 /* Individual Artwork */  
-.portfolio-item { display: flex; flex-direction: column;
-  flex: 0 0 auto; margin: 0; padding: 0; }
+.portfolio-item,
+.caption-gallery figure { display: block; flex: 0 0 auto; margin: 0; padding: 0; }
 
 /* Gallery Images */
 .scroll-container img,
-.scroll-container.caption-gallery img { display: block; height: 240px;
-  width: auto; max-width: none; flex-shrink: 0; object-fit: contain; margin: 0; padding: 0; }
-
+.scroll-container.caption-gallery img,
+.portfolio-item img {
+  display: block;
+  height: 240px;
+  max-height: 240px;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+}
 /* Artwork Image */
 .portfolio-item img { display: block; height: 320px; width: auto;
   max-width: none; object-fit: contain; margin: 0; }
