@@ -199,7 +199,14 @@ body { display: flex; background-color: var(--primary-ivory-50); }
   max-width: none;
   flex-shrink: 0;
   object-fit: contain;
-}  
+}
+
+/* Hide Captions on Mobile */
+
+.portfolio-item figcaption,
+.caption-gallery figcaption {
+  display: none;
+}
 /* Project Credits */
 .portfolio-credits p { font-size: 12px; line-height: 1.35; }
 .portfolio-credits { margin-top: 32px; }
