@@ -177,11 +177,11 @@ body { display: flex; background-color: var(--primary-ivory-50); }
   display: flex; align-items: center; justify-content: center;
   writing-mode: vertical-rl; transform: rotate(180deg); }
 
-.portfolio-panel { flex: 1; min-height: 420px; border: 1.5px solid var(--purple-700);
+.portfolio-panel { flex: 1; min-height: 360px; border: 1.5px solid var(--purple-700);
   border-radius: 18px; box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
   padding: 1.7rem 1.5rem 0 1.5rem ; box-sizing: border-box; overflow: hidden; }
 
-.scroll-container { width: 100%; height: 380px;
+.scroll-container { width: 100%; height: 320px;
   white-space: nowrap; overflow-x: auto; overflow-y: hidden; gap: 1rem;  
   display: flex; align-items: center; padding: 0; box-sizing: border-box; }
 
@@ -206,7 +206,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 .app-project-row { gap: 3rem; }
 /* Panel */
 .app-project-panel { display: flex; align-items: center;
-  gap: 1rem; min-height: 420px; padding: 0rem 1.8rem; overflow: hidden; }
+  gap: 1rem; min-height: 360px; padding: 0rem 1.8rem; overflow: hidden; }
 
 
 /* ================= LEFT SIDE ================= */
@@ -233,9 +233,9 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 /* ================= RIGHT SIDE ================= */
 .app-project-screens { flex: 1; display: flex; align-items: center; gap: 1.5rem;
-  min-width: 0; height: 400px; overflow-x: auto; overflow-y: hidden;
+  min-width: 0; height: 340px; overflow-x: auto; overflow-y: hidden;
   scroll-behavior: smooth; }
-.app-project-screens img { flex: 0 0 auto; width: auto; height: 380px; max-width: none;
+.app-project-screens img { flex: 0 0 auto; width: auto; height: 320px; max-width: none;
   flex-shrink: 0; object-fit: contain; margin: 0; padding: 0; }
 
 
