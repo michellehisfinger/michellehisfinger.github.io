@@ -198,25 +198,13 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 /* Portfolio Gallery Width */
 @media (min-width: 600px) {
-
-  .portfolio-section .container {
-    width: 81%; max-width: none;
-    margin-left: 12%; margin-right: 7%;
-    padding: 0; box-sizing: border-box; }
-
-  .portfolio-section .container > .row > .one.column {
-    display: none; }
-
-  .portfolio-section .container > .row > .eleven.columns {
-    width: 100%; margin-left: 0; }
-
+  .portfolio-section .container { width: 81%; max-width: none;
+    margin-left: 12%; margin-right: 7%; padding: 0; box-sizing: border-box; }
+  .portfolio-section .container > .row > .one.column { display: none; }
+  .portfolio-section .container > .row > .eleven.columns { width: 100%; margin-left: 0; }
   .portfolio-list { width: 100%; }
-
   .portfolio-row { width: 100%; gap: 3rem; }
-
-  .portfolio-panel { flex: 1; min-width: 0; }
-
-}
+  .portfolio-panel { flex: 1; min-width: 0; } }
 
 /* =========================================================
    DESKTOP - MOBILE APP / MOBILE WEB PROJECTS
@@ -454,7 +442,6 @@ img { display: block; max-width: 100%; }
 /* 3. MOBILE - Typography */
 
 .main-nav-link { color: var(--primary-grey-950); text-decoration: none; }
-
 .main-nav-link:hover { color: var(--primary-purple-900); }
 
 .gradient-text {
@@ -532,7 +519,6 @@ img { display: block; max-width: 100%; }
 /* 6. MOBILE - CARD section */
 
 .cards-section { padding: 1rem; }
-
 .card { margin-bottom: 3rem; }
 .cards-row { margin-bottom: 0.5rem; }
 .cards-row .columns { width: 100%; margin-left: 0; margin-bottom: 0; float: none; }
@@ -543,9 +529,7 @@ img { display: block; max-width: 100%; }
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); }
 
 .card-inner { display: flex; gap: 1rem; }
-
 .card-text { width: 60%; }
-
 .card-image { width: 40%; flex: 0 0 40%; display: flex; align-items: center; }
 
 .thumbnail { width: 100%; max-width: 200px; height: auto; object-fit: contain; }
@@ -587,9 +571,7 @@ img { display: block; max-width: 100%; }
 .portfolio-hero p { margin: 0; white-space: normal; }
 
 .portfolio-section { padding: 1rem 0 ; }
-
 .portfolio-list { display: flex; flex-direction: column; gap: 2rem; width: 100%; }
-
 .portfolio-row { display: block; width: 100%; }
 
 .portfolio-label {
@@ -599,10 +581,13 @@ img { display: block; max-width: 100%; }
   width: auto; min-height: auto; background: none; box-shadow: none; }
 
 .portfolio-panel {
-  width: 100%; min-height: 235px;
+  width: 100%; min-height: 265px;
   border: 1.5px solid var(--primary-purple-900); border-radius: 20px;
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
   padding: 0.3rem  1.2rem 1.2rem; box-sizing: border-box; overflow: hidden; }
+
+.app-project-screens { height: 240px; }
+.app-project-screens img { height: 100%; width: auto; }
 
 .portfolio-panel::before {
   content: attr(data-title); display: block; text-align: center; color: var(--primary-purple-900); 
