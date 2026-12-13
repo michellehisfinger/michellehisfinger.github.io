@@ -223,7 +223,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ================= LEFT SIDE ================= */
 .portfolio-panel.app-project-panel .app-project-info {  
   flex: 0 0 28%; width: 28%; max-width: 28%; display: grid;
-  grid-template-columns: 75px 1fr; column-gap: 1.2rem; row-gap: 1.5rem; 
+  grid-template-columns: auto auto; column-gap: 1.5rem; row-gap: 1.5rem; 
   align-items: start; min-width: 0; }
 
 .portfolio-panel.app-project-panel .app-project-screens 
@@ -255,7 +255,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 .figma-prototype-btn {
   grid-column: 1 / -1; grid-row: 3;
   justify-self: center; margin: 0; }
-  
+
 /* ================= FIGMA BUTTON ================= */
 .figma-prototype-btn { grid-column: 1 / -1; justify-self: center;
   display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; 
