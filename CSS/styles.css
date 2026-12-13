@@ -196,6 +196,28 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 .portfolio-credits p { font-size: 12px; line-height: 1.35; }
 .portfolio-credits { margin-top: 32px; }
 
+/* Portfolio Gallery Width */
+@media (min-width: 600px) {
+
+  .portfolio-section .container {
+    width: 81%; max-width: none;
+    margin-left: 12%; margin-right: 7%;
+    padding: 0; box-sizing: border-box; }
+
+  .portfolio-section .container > .row > .one.column {
+    display: none; }
+
+  .portfolio-section .container > .row > .eleven.columns {
+    width: 100%; margin-left: 0; }
+
+  .portfolio-list { width: 100%; }
+
+  .portfolio-row { width: 100%; gap: 3rem; }
+
+  .portfolio-panel { flex: 1; min-width: 0; }
+
+}
+
 /* =========================================================
    DESKTOP - MOBILE APP / MOBILE WEB PROJECTS
 ========================================================= */
