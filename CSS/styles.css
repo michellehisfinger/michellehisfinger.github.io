@@ -181,7 +181,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 .portfolio-panel { flex: 1; min-height: 420px; border: 1.5px solid var(--purple-700);
   border-radius: 18px; box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
-  padding: 1.5rem 1.5rem 1.2rem 1.5rem; box-sizing: border-box; overflow: hidden; }
+  padding: 1.5rem 1.5rem 1rem 1.5rem; box-sizing: border-box; overflow: hidden; }
 
 .scroll-container { width: 100%; height: 380px;
   white-space: nowrap; overflow-x: auto; overflow-y: hidden; gap: 1rem;  
@@ -603,7 +603,7 @@ img { display: block; max-width: 100%; }
   width: 100%; min-height: 235px; height: auto;
   border: 1.5px solid var(--primary-purple-900); border-radius: 20px;
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
-  padding: 1.2rem 1.2rem 1rem 1.2rem; box-sizing: border-box; overflow: hidden; }
+  padding: 1.2rem 1.2rem 0.6rem 1.2rem; box-sizing: border-box; overflow: hidden; }
 
 /* Horizontal Gallery */
 .scroll-container {
@@ -611,8 +611,7 @@ img { display: block; max-width: 100%; }
   overflow-x: auto; overflow-y: hidden; margin: 0; padding: 0; box-sizing: border-box; }
 
 /* Gallery Images */
-.scroll-container img {
-  display: block; height: 100%; width: auto; max-width: none; 
+.scroll-container img { display: block; height: 100%; width: auto; max-width: none; 
   flex-shrink: 0; object-fit: contain; margin: 0; padding: 0; }
 
 /* Project Credits */
