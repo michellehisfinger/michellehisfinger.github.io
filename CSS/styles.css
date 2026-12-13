@@ -606,14 +606,24 @@ img { display: block; max-width: 100%; }
   width: auto; min-height: auto; background: none; box-shadow: none; }
 
 .portfolio-panel {
-  width: 100%; min-height: 265px;
+  width: 100%; min-height: 235px; height: auto;
   border: 1.5px solid var(--primary-purple-900); border-radius: 20px;
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
   padding: 0.3rem  1.2rem 1.2rem; box-sizing: border-box; overflow: hidden; }
 
-.app-project-screens { height: 240px; }
-.app-project-screens img { height: 100%; width: auto; }
+/* Horizontal Gallery */
+.scroll-container {
+  display: flex; align-items: center;
+  width: 100%; height: 200px; gap: 1rem;
+  overflow-x: auto; overflow-y: hidden;
+  padding: 0; box-sizing: border-box; }
 
+/* Gallery Images */
+.scroll-container img {
+  display: block; height: 100%; width: auto;
+  max-width: none; flex-shrink: 0;
+  object-fit: contain; margin: 0; padding: 0; }
+  
 .portfolio-panel::before {
   content: attr(data-title); display: block; text-align: center; color: var(--primary-purple-900); 
   font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
