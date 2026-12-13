@@ -603,7 +603,7 @@ img { display: block; max-width: 100%; }
   width: 100%; min-height: 235px; height: auto;
   border: 1.5px solid var(--primary-purple-900); border-radius: 20px;
   box-shadow: 0 6px 10px rgba(124, 60, 18, 0.18); background-color: transparent;
-  padding: 1.2rem 1.5rem 1.5rem 1.5rem; box-sizing: border-box; overflow: hidden; }
+  padding: 1.2rem 1.2rem 1rem 1.2rem; box-sizing: border-box; overflow: hidden; }
 
 /* Horizontal Gallery */
 .scroll-container {
