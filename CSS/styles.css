@@ -223,21 +223,20 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ================= LEFT SIDE ================= */
 .portfolio-panel.app-project-panel .app-project-info {  
   flex: 0 0 28%; width: 28%; max-width: 28%; display: grid;
-  grid-template-columns: 80px 1fr; column-gap: 1.5rem; row-gap: 1.5rem; 
-  align-items: start; min-width: 0; }
+  grid-template-columns: 75px 1fr;  grid-template-rows: auto auto auto;
+  column-gap: 1.5rem; row-gap: 1.5rem; align-items: start; min-width: 0; }
 
 .portfolio-panel.app-project-panel .app-project-screens 
   { flex: 1 1 0; min-width: 0; gap: 1rem}
 
 .app-project-copy { display: contents; }
 
-/* Project Title */
-.app-project-copy h4 {
-  grid-column: 1 / -1; grid-row: 1;
+/* Title */
+.app-project-title { grid-column: 1 / -1; grid-row: 1;
   text-align: center; margin: 0;
   color: var(--primary-purple-900); }
 
-/* Project Icon */
+/* Icon */
 .app-project-logo {
   grid-column: 1; grid-row: 2;
   width: 75px; height: 75px;
@@ -246,10 +245,10 @@ body { display: flex; background-color: var(--primary-ivory-50); }
   align-self: start; margin: 0; }
 
 /* Project Description */
-.app-project-copy p {
-  grid-column: 2; grid-row: 2;
-  margin: 0; font-size: 1em; line-height: 1.5;
-  text-align: left; }
+.app-project-copy { grid-column: 2; grid-row: 2;
+  display: block; width: 100%; min-width: 0; }
+.app-project-copy p { margin: 0; font-size: 1em;
+  line-height: 1.5; text-align: left; }
 
 /* Project Button */
 .figma-prototype-btn {
