@@ -43,7 +43,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* Desktop Animated Logo */
 .sidebar .logo video {
   display: block; width: 100%; max-width: 230px;
-  height: auto; aspect-ratio: 11 / 10;
+  height: auto; aspect-ratio: 11 / 10; 
+  transform: scale(1.2); transform-origin: center;
   object-fit: contain; margin: 0; padding: 0; border: none; }
 
 /* 3. Header */
@@ -278,10 +279,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ===== 8. ABOUT ME PAGE ===== */
 
 .aboutme-hero { margin: 7rem 0 2rem 4rem; }
-
 .aboutme-hero-image { width: 100%; display: flex; justify-content: center;
   align-items: center; overflow: visible; }
-
 .aboutme-hero-image img { display: block; width: auto; max-width: 100%;
   height: auto; max-height: 420px; object-fit: contain; }
 
@@ -303,10 +302,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ===== 9. CONTACT PAGE ===== */
 
 .contact-hero { margin: 7rem 0 2rem 4rem; }
-
 .contact-hero-text h2 { margin-bottom: 1rem; }
 .contact-hero-text p { margin: 0; max-width: 900px; }
-
 .contact-section { padding: 2rem 0 5rem; }
 
 .contact-card {
@@ -351,10 +348,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ===== 10. HIS FINGER PAGE ===== */
 
 .hisfinger-hero { margin: 7rem 4rem 1.5rem 8rem; }
-
 .hisfinger-hero-text h2 { margin-bottom: 1rem; }
 .hisfinger-hero-text p { margin: 0; max-width: 800px; }
-
 .hisfinger-section { padding: 2rem 0 5rem; }
 
 .hisfinger-slideshow-card {
@@ -496,12 +491,12 @@ img { display: block; max-width: 100%; }
 /* Same header height on Home and Portfolio */
   .mobile-header { box-sizing: border-box; min-height: 160px; align-items: center; }
 
- /* Align the animated logo with the Portfolio logo */
+/* Align the animated logo with the Portfolio logo */
   .mobile-header .mobile-header-logo {
     display: flex; align-items: center; justify-content: center;
     width: min(230px, 65vw); height: 140px; margin-left: 1rem; }
 
-  /* Fill the logo area while preserving the feather’s proportions */
+/* Fill the logo area while preserving the feather’s proportions */
   .mobile-header .mobile-header-logo video {
     display: block; width: 100%; height: 100%; object-fit: contain;
     object-position: center; transform: none; clip-path: inset(0 0 2px 0); }
@@ -623,7 +618,7 @@ img { display: block; max-width: 100%; }
   display: block; height: 100%; width: auto;
   max-width: none; flex-shrink: 0;
   object-fit: contain; margin: 0; padding: 0; }
-  
+
 .portfolio-panel::before {
   content: attr(data-title); display: block; text-align: center; color: var(--primary-purple-900); 
   font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
