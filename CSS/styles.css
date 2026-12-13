@@ -223,7 +223,7 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 /* ================= LEFT SIDE ================= */
 .portfolio-panel.app-project-panel .app-project-info {  
   flex: 0 0 28%; width: 28%; max-width: 28%; display: grid;
-  grid-template-columns: auto auto; column-gap: 1.5rem; row-gap: 1.5rem; 
+  grid-template-columns: 80px 1fr; column-gap: 1.5rem; row-gap: 1.5rem; 
   align-items: start; min-width: 0; }
 
 .portfolio-panel.app-project-panel .app-project-screens 
