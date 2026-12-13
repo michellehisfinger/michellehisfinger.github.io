@@ -185,7 +185,8 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 .scroll-container { width: 100%; height: 380px;
   white-space: nowrap; overflow-x: auto; overflow-y: hidden; gap: 1rem;  
-  display: flex; align-items: center; padding: 0; box-sizing: border-box; }
+  display: flex; align-items: center; padding: 0; box-sizing: border-box; 
+  scrollbar-width: none; .scroll-container::-webkit-scrollbar { display: none; }}
 
 .scroll-container img {
   display: block; height: 100%; width: auto;  max-width: none; margin-right: 1rem; 
@@ -608,9 +609,7 @@ img { display: block; max-width: 100%; }
 /* Horizontal Gallery */
 .scroll-container {
   display: flex; align-items: center; width: 100%; height: 200px; gap: 1rem;
-  overflow-x: auto; overflow-y: hidden; margin: 0; padding: 0; box-sizing: border-box;
-  scrollbar-width: none; }
-.scroll-container::-webkit-scrollbar { display: none; }
+  overflow-x: auto; overflow-y: hidden; margin: 0; padding: 0; box-sizing: border-box; }
 
 /* Gallery Images */
 .scroll-container img { display: block; height: 100%; width: auto; max-width: none; 
