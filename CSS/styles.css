@@ -222,21 +222,40 @@ body { display: flex; background-color: var(--primary-ivory-50); }
 
 /* ================= LEFT SIDE ================= */
 .portfolio-panel.app-project-panel .app-project-info {  
-    flex: 0 0 28%; width: 28%; max-width: 28%; display: grid;
-  grid-template-columns: 75px 1fr; 
-  column-gap: 1rem; row-gap: 1.5rem; min-width: 0; min-width: 0; }
+  flex: 0 0 28%; width: 28%; max-width: 28%; display: grid;
+  grid-template-columns: 75px 1fr; column-gap: 1.2rem; row-gap: 1.5rem; 
+  align-items: start; min-width: 0; }
 
-.portfolio-panel.app-project-panel .app-project-screens {
-    flex: 1 1 0 !important;
-    min-width: 0;
-    gap: 1rem !important; }
+.portfolio-panel.app-project-panel .app-project-screens 
+  { flex: 1 1 0; min-width: 0; gap: 1rem}
 
-.app-project-logo { width: 80px; height: 80px; object-fit: contain;
-  border-radius: 16px; box-shadow: 0 5px 10px rgba(79, 46, 142, 0.15); }
-.app-project-copy { width: 100%; min-width: 0; align-self: center; }
-.app-project-copy h4 { margin: 0 0 0.8rem 0; color: var(--primary-purple-900); }
-.app-project-copy p { margin: 0; font-size: 1em; line-height: 1.5; }
+.app-project-copy { display: contents; }
 
+/* Project Title */
+.app-project-copy h4 {
+  grid-column: 1 / -1; grid-row: 1;
+  text-align: center; margin: 0;
+  color: var(--primary-purple-900); }
+
+/* Project Icon */
+.app-project-logo {
+  grid-column: 1; grid-row: 2;
+  width: 75px; height: 75px;
+  object-fit: contain; border-radius: 16px;
+  box-shadow: 0 5px 10px rgba(79, 46, 142, 0.15);
+  align-self: start; margin: 0; }
+
+/* Project Description */
+.app-project-copy p {
+  grid-column: 2; grid-row: 2;
+  margin: 0; font-size: 1em; line-height: 1.5;
+  text-align: left; }
+
+/* Project Button */
+.figma-prototype-btn {
+  grid-column: 1 / -1; grid-row: 3;
+  justify-self: center; margin: 0; }
+  
 /* ================= FIGMA BUTTON ================= */
 .figma-prototype-btn { grid-column: 1 / -1; justify-self: center;
   display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; 
